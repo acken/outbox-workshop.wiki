@@ -4,7 +4,7 @@ First to prepare for setting the project up go through the initial steps in the 
 For every service you want to set up you must run `npm install` inside the service directory to install it's package dependencies. If you want to start any of the services on a different port instead of running `npm start` run on Linux/OSX `PORT=3034 npm start` and on Windows `set PORT=3034 & npm start`. In this example the service will run with port 3034.
 
 ## Start Discovery Service
-To start the discovery service enter the discovery root directory and run `npm start`. This will start the discovery service on port 30332. You can now go to http://localhost:3032 to view the service discovery status.
+To start the discovery service enter the discovery root directory and run `npm start`. This will start the discovery service on port 3032. You can now go to http://localhost:3032 to view the service discovery status.
 
 ## Start SMS Gateway Service
 To start the SMS Gateway service go into the smsGateway directory. Inside this directory open the config.js file. In this file set the serviceDiscovery setting to the url displayed in the discovery service page. If you run locally http://localhost:3032 should work just fine. Then run `npm start`. This starts the gateway service. You will see the service starting to receive heartbeat calls regularly and it will show up on the discovery page.
