@@ -2,4 +2,5 @@ This is just a short writeup explaining how the sample for this workshop is wire
 
 * [About The Application](About The Application)
 * System Overview
+* Running System Locally
 * API
